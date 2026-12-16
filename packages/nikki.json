@@ -1,0 +1,8 @@
+{
+  "tag": "v1.27.0",
+  "branch": "25.12",
+  "hash": "sha256-aC58g6XWP+/6EdB+HrtPq6pD9kxDIu/Gv+VuMxyJDag=",
+  "nikki": "2026.12.12-r1",
+  "luci-app-nikki": "1.27.0-r1",
+  "mihomo-meta": "1.19.35"
+}
